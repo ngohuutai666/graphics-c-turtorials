@@ -4,11 +4,7 @@ Hướng dẫn cài đặt thư viện đồ họa **WinBGIm / `graphics.h`** đ
 
 ## 1. Tải thư viện
 
-Tải các tệp thư viện tại repository:
-
-➡️ https://github.com/acsfid/graphics.h
-
-Tải đủ **3 tệp** được cung cấp trong repository.
+Tải các tệp thư viện tại file zip trên, sau đó giải nén sẽ nhận được **3 tệp** cần thiết.
 
 ## 2. Sao chép tệp vào thư mục trình biên dịch
 
@@ -53,5 +49,3 @@ Nếu gặp lỗi liên kết, hãy kiểm tra lại:
 - Cấu hình compiler 32-bit có phù hợp với bộ thư viện hay không.
 
 ---
-
-**Nguồn thư viện:** [acsfid/graphics.h](https://github.com/acsfid/graphics.h)
